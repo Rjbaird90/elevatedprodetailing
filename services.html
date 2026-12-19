@@ -20,6 +20,7 @@
     @media(max-width:760px){.topbar .wrap{justify-content:center;text-align:center;padding:6px 0;gap:6px;font-size:12px}.topbar span:nth-child(2){display:none}.nav{min-height:auto;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:10px;padding:8px 0}.brand img{width:142px;max-width:48vw}.mobile-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px}.menu-toggle{display:inline-flex;font-size:13px}.desktop-book{display:none}.mobile-call{display:inline-flex;width:auto;padding:9px 13px;font-size:13px;box-shadow:none}.nav-links{display:none;position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:80;width:100%;padding:14px;border:1px solid var(--line);border-radius:18px;background:rgba(5,5,5,.97);box-shadow:0 18px 50px rgba(0,0,0,.7);backdrop-filter:blur(18px);grid-template-columns:1fr;gap:0;text-align:center}.nav-links.open{display:grid}.nav-links a{display:block;padding:13px 10px;border-bottom:1px solid var(--white-line);font-size:12px;letter-spacing:.12em}.nav-links a:last-child{border-bottom:0}.hero{padding-top:44px}section{padding:52px 0}.btn{width:100%}.mobile-call{width:auto}.hero-actions{width:100%}.service-grid,.addon-grid,.rate-grid,.custom-grid{grid-template-columns:1fr}.panel,.card{padding:22px;border-radius:22px}}
     .addon-result{grid-column:span 2;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:0;padding:0;overflow:hidden;border-color:rgba(201,162,39,.5);background:radial-gradient(circle at top right,rgba(201,162,39,.14),transparent 48%),rgba(255,255,255,.035)}.addon-result img{width:100%;height:220px;min-height:0;object-fit:contain;align-self:center;background:#050505}.addon-result-copy{padding:20px;display:flex;flex-direction:column;justify-content:center}.addon-result .result-label{color:var(--gold);font-size:11px;text-transform:uppercase;letter-spacing:.13em;margin-bottom:10px}.addon-result .result-title{font-family:"Playfair Display",Georgia,serif;color:var(--text);font-size:26px;line-height:1.05}.addon-result .result-price{font-size:26px}@media(max-width:980px){.addon-result{grid-column:span 1;grid-template-columns:1fr}.addon-result img{height:200px}.addon-result-copy{padding:18px}.addon-result .result-title{font-size:25px}}
     .protection-upgrade{margin:0 0 22px;padding:18px;border:1px solid rgba(201,162,39,.4);border-left:3px solid var(--gold);border-radius:14px;background:linear-gradient(135deg,rgba(201,162,39,.12),rgba(201,162,39,.025))}.protection-upgrade>strong{display:block;color:#f4d986;font-size:16px;line-height:1.4;margin-bottom:8px}.service-card .protection-upgrade p{font-size:14px;line-height:1.55;margin:0 0 12px}.protection-upgrade b{color:var(--text)}.protection-upgrade a{display:inline-block;color:#f4d986;font-size:14px;font-weight:800;line-height:1.5;text-decoration:underline;text-underline-offset:4px}.protection-upgrade a:hover{color:var(--text)}.protection-upgrade a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.protection-upgrade small{display:block;margin-top:10px;color:var(--muted);font-size:11px;line-height:1.5}
+    :where(img[width][height]) { height: auto; }
   </style>
 <link rel="stylesheet" href="gift-certificates.css?v=20261102-1">
   <link rel="stylesheet" href="winter-notice.css">
@@ -36,7 +37,7 @@
 
   <header>
     <div class="wrap nav">
-      <a class="brand" href="index.html" aria-label="Elevated Pro Detailing Home"><img src="assets/images/branding/elevated-logo-slick-transparent-v2.png" alt="Elevated Pro Detailing logo" /></a>
+      <a class="brand" href="index.html" aria-label="Elevated Pro Detailing Home"><img src="assets/optimized/elevated-logo-slick-transparent.webp" width="640" height="282" alt="Elevated Pro Detailing logo" /></a>
       <div class="mobile-actions">
         <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span class="menu-icon">&#9776;</span> Menu</button>
         <a class="btn small mobile-call" href="tel:2624907620">Call</a>
@@ -218,7 +219,7 @@
             <h3>1-Step Paint Enhancement</h3>
             <p>A gloss-focused machine polish for light swirls, haze, and oxidation.</p>
             <figure class="service-result">
-              <img src="assets/images/services/1-step-paint-correction-before-after.jpg" alt="Before and after comparison of bug etching removed from a Honda hood with a one-step paint correction" loading="lazy" decoding="async" />
+              <img src="assets/optimized/1-step-paint-correction-before-after.webp" width="960" height="718" loading="lazy" decoding="async" alt="Before and after comparison of bug etching removed from a Honda hood with a one-step paint correction" />
               <figcaption><strong>Real result:</strong> bug etching removed with a 1-step paint correction.</figcaption>
             </figure>
             <ul>
@@ -275,7 +276,7 @@
 
 <section class="gift-section" id="gift-certificates" aria-labelledby="gift-title">
   <div class="wrap gift-card">
-    <img class="gift-image" src="assets/images/promotions/gift-certificate-black-gold.png" alt="Black and gold Elevated Pro Detailing gift certificate with a gold ribbon and the words The Gift of a Fresh Detail" width="1536" height="1024" loading="lazy" decoding="async">
+    <img class="gift-image" src="assets/optimized/gift-certificate-black-gold.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Black and gold Elevated Pro Detailing gift certificate with a gold ribbon and the words The Gift of a Fresh Detail">
     <div class="gift-copy">
       <div class="kicker">Gift Certificates</div>
       <h2 id="gift-title">Give someone that fresh-detail feeling.</h2>
@@ -365,7 +366,7 @@
           </div>
         </div>
         <div class="panel">
-          <img class="flyer-img" src="assets/images/pricing/elevated-pro-pricing-2026-11-01.png?v=20261101" alt="Elevated Pro Detailing pricing flyer with current service packages and add-on prices" />
+          <img class="flyer-img" src="assets/optimized/elevated-pro-pricing-2026-11-01.webp" width="1024" height="1536" loading="lazy" decoding="async" alt="Elevated Pro Detailing pricing flyer with current service packages and add-on prices" />
         </div>
       </div>
     </section>
@@ -379,7 +380,7 @@
         </div>
         <div class="addon-grid">
           <article class="addon addon-result">
-            <img src="assets/images/services/pet-hair-removal-before-after.jpg" alt="Minivan backseat area with embedded pet hair before and after professional removal" loading="lazy" decoding="async" />
+            <img src="assets/optimized/pet-hair-removal-before-after.webp" width="880" height="960" loading="lazy" decoding="async" alt="Minivan backseat area with embedded pet hair before and after professional removal" />
             <div class="addon-result-copy">
               <span class="result-label">Real Customer Result</span>
               <span class="result-title">Pet Hair Removal</span>
@@ -388,7 +389,7 @@
             </div>
           </article>
           <article class="addon addon-result">
-            <img src="assets/images/services/heavy-stain-treatment-before-after.jpg" alt="Vehicle carpet before and after heavy stain treatment, showing stained carpet on the left and cleaned carpet on the right" width="1000" height="1000" loading="lazy" decoding="async" />
+            <img src="assets/optimized/heavy-stain-treatment-before-after.webp" width="960" height="960" loading="lazy" decoding="async" alt="Vehicle carpet before and after heavy stain treatment, showing stained carpet on the left and cleaned carpet on the right" />
             <div class="addon-result-copy">
               <span class="result-label">Real Customer Result</span>
               <span class="result-title">Heavy Stain Treatment</span>
@@ -401,7 +402,7 @@
           <div class="addon"><span>Carpet Shampoo Extraction</span><p>Deeper cleaning for carpets and mats.</p><strong>$30</strong></div>
           <div class="addon"><span>Odor Eliminator Bomb</span><p>Helps reduce lingering interior odors.</p><strong>$30</strong></div>
           <article class="addon addon-result" id="headlight-restoration">
-            <img src="assets/images/services/headlight-restoration-before-after.jpg?v=2" alt="Cloudy, yellowed headlight before restoration on top and the clear lens after restoration below" width="1400" height="1535" loading="lazy" decoding="async" />
+            <img src="assets/optimized/headlight-restoration-before-after.webp" width="876" height="960" loading="lazy" decoding="async" alt="Cloudy, yellowed headlight before restoration on top and the clear lens after restoration below" />
             <div class="addon-result-copy">
               <span class="result-label">Real Customer Result</span>
               <span class="result-title">Headlight Restoration</span>
@@ -410,7 +411,7 @@
             </div>
           </article>
           <article class="addon addon-result" id="ceramic-coating">
-            <img src="assets/images/services/ceramic-coating-exterior.jpg" alt="Glossy red vehicle exterior after ceramic coating" loading="lazy" decoding="async" />
+            <img src="assets/optimized/ceramic-coating-exterior.webp" width="720" height="960" loading="lazy" decoding="async" alt="Glossy red vehicle exterior after ceramic coating" />
             <div class="addon-result-copy">
               <span class="result-label">Real Customer Result</span>
               <span class="result-title">Ceramic Spray Coating</span>

@@ -886,88 +886,205 @@
     .referral-copy .referral-terms{font-size:13px;line-height:1.7;margin:22px 0 0;padding-top:18px;border-top:1px solid var(--line);}
     .referral-art{width:100%;height:auto;border-radius:18px;}
     @media(max-width:760px){.referral-card{grid-template-columns:1fr;padding:26px;gap:24px;}.referral-copy h2{font-size:34px;}}
+    :where(img[width][height]) { height: auto; }
   </style>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "AutomotiveBusiness"],
-    "@id": "https://elevatedprodetailing.com/#business",
-    "name": "Elevated Pro Detailing",
-    "url": "https://elevatedprodetailing.com/",
-    "telephone": "+1-262-490-7620",
-    "image": "https://elevatedprodetailing.com/assets/images/branding/elevated-logo-slick-transparent.png",
-    "logo": "https://elevatedprodetailing.com/assets/images/branding/elevated-logo-slick-transparent.png",
-    "description": "Elevated Pro Detailing provides professional mobile and drop-off car detailing for cars, SUVs, trucks, and daily drivers in Fort Atkinson, WI and surrounding Southeast Wisconsin communities. Services include interior detailing, exterior detailing, Signature Restore packages, paint enhancement, paint correction, and add-on services.",
-    "priceRange": "$$",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Fort Atkinson",
-      "addressRegion": "WI",
-      "addressCountry": "US"
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "LocalBusiness",
+    "AutomotiveBusiness"
+  ],
+  "@id": "https://elevatedprodetailing.com/#business",
+  "name": "Elevated Pro Detailing",
+  "url": "https://elevatedprodetailing.com/",
+  "telephone": "+1-262-490-7620",
+  "image": "https://elevatedprodetailing.com/assets/images/branding/elevated-logo-slick-transparent.png",
+  "logo": "https://elevatedprodetailing.com/assets/images/branding/elevated-logo-slick-transparent.png",
+  "description": "Elevated Pro Detailing provides professional mobile and drop-off car detailing for cars, SUVs, trucks, and daily drivers in Fort Atkinson, WI and surrounding Southeast Wisconsin communities. Services include interior detailing, exterior detailing, Signature Restore packages, paint enhancement, paint correction, and add-on services. Detailing is by appointment Friday through Sunday. Phone and text hours are separate.",
+  "priceRange": "$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "408 Taft St",
+    "addressLocality": "Fort Atkinson",
+    "addressRegion": "WI",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Fort Atkinson"
     },
-    "areaServed": [
-      { "@type": "City", "name": "Fort Atkinson" },
-      { "@type": "City", "name": "Jefferson" },
-      { "@type": "City", "name": "Whitewater" },
-      { "@type": "City", "name": "Lake Mills" },
-      { "@type": "City", "name": "Oconomowoc" },
-      { "@type": "City", "name": "Johnson Creek" },
-      { "@type": "City", "name": "Watertown" },
-      { "@type": "City", "name": "Milton" },
-      { "@type": "City", "name": "Edgerton" },
-      { "@type": "City", "name": "Janesville" },
-      { "@type": "City", "name": "Milwaukee" },
-      { "@type": "City", "name": "Madison" },
-      { "@type": "City", "name": "Ixonia" },
-      { "@type": "City", "name": "Delafield" }
-    ],
-    "sameAs": [
-      "https://www.facebook.com/ElevatedProDetailing"
-    ],
-    "makesOffer": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Interior Auto Detailing",
-          "serviceType": "Interior auto detailing"
+    {
+      "@type": "City",
+      "name": "Jefferson"
+    },
+    {
+      "@type": "City",
+      "name": "Whitewater"
+    },
+    {
+      "@type": "City",
+      "name": "Lake Mills"
+    },
+    {
+      "@type": "City",
+      "name": "Oconomowoc"
+    },
+    {
+      "@type": "City",
+      "name": "Johnson Creek"
+    },
+    {
+      "@type": "City",
+      "name": "Watertown"
+    },
+    {
+      "@type": "City",
+      "name": "Milton"
+    },
+    {
+      "@type": "City",
+      "name": "Edgerton"
+    },
+    {
+      "@type": "City",
+      "name": "Janesville"
+    },
+    {
+      "@type": "City",
+      "name": "Milwaukee"
+    },
+    {
+      "@type": "City",
+      "name": "Madison"
+    },
+    {
+      "@type": "City",
+      "name": "Ixonia"
+    },
+    {
+      "@type": "City",
+      "name": "Delafield"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/ElevatedProDetailing"
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Interior Auto Detailing",
+        "serviceType": "Interior auto detailing",
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ]
         }
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Exterior Auto Detailing",
+        "serviceType": "Exterior auto detailing",
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ]
+        }
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Signature Restore Detail Package",
+        "serviceType": "Full interior and exterior auto detailing",
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ]
+        }
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Paint Enhancement",
+        "serviceType": "One-step paint enhancement",
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ]
+        }
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Paint Correction",
+        "serviceType": "Two-step paint correction",
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ]
+        }
+      }
+    }
+  ],
+  "email": "Rob@ElevatedProDetailing.com",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+1-262-490-7620",
+    "email": "Rob@ElevatedProDetailing.com",
+    "hoursAvailable": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Sunday"
+        ],
+        "opens": "07:00",
+        "closes": "18:00"
       },
       {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Exterior Auto Detailing",
-          "serviceType": "Exterior auto detailing"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Signature Restore Detail Package",
-          "serviceType": "Full interior and exterior auto detailing"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Paint Enhancement",
-          "serviceType": "One-step paint enhancement"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Paint Correction",
-          "serviceType": "Two-step paint correction"
-        }
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "07:00",
+        "closes": "20:00"
       }
     ]
   }
+}
   </script>
   <link rel="stylesheet" href="winter-notice.css">
 </head>
@@ -986,7 +1103,7 @@
   <header>
     <div class="wrap nav">
       <a class="brand" href="#top" aria-label="Elevated Pro Detailing Home">
-        <img src="assets/images/branding/elevated-logo-slick-transparent.png" alt="Elevated Pro Detailing logo" />
+        <img src="assets/optimized/elevated-logo-slick-transparent.webp" width="640" height="282" alt="Elevated Pro Detailing logo" />
       </a>
 
       <div class="mobile-actions">
@@ -1048,10 +1165,33 @@
 
         <div class="hero-media">
           <div class="hero-video-card" aria-label="Foam cannon detailing process video">
-            <video autoplay muted loop playsinline preload="metadata" poster="assets/images/gallery/Mike Before & After2.png" class="hero-showcase-video">
-              <source src="assets/videos/foam-cannon-web.mp4" type="video/mp4">
+            <video muted loop playsinline preload="none" poster="assets/optimized/foam.webp" class="hero-showcase-video">
+              <source src="assets/optimized/foam.mp4" type="video/mp4">
               Your browser does not support video.
             </video>
+            <script>
+              (() => {
+                const video = document.querySelector('.hero-showcase-video');
+                const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+                let visible = !('IntersectionObserver' in window);
+                function updatePlayback() {
+                  if (!visible || document.hidden || reduced.matches || navigator.connection?.saveData) {
+                    video.pause();
+                  } else {
+                    video.play().catch(() => {}); // Leave the poster if autoplay is blocked.
+                  }
+                }
+                if (!visible) {
+                  new IntersectionObserver(([entry]) => {
+                    visible = entry.isIntersecting;
+                    updatePlayback();
+                  }).observe(video);
+                }
+                document.addEventListener('visibilitychange', updatePlayback);
+                reduced.addEventListener?.('change', updatePlayback);
+                updatePlayback();
+              })();
+            </script>
             <div class="video-overlay">
               <div class="video-kicker"><i class="fa-solid fa-droplet"></i> See The Process</div>
               <strong>Foam cannon wash with a careful finish.</strong>
@@ -1188,7 +1328,7 @@
             <a class="btn" href="sms:2624907620">Text Us About Referrals</a>
             <p class="referral-terms"><strong>Referral terms:</strong> You must be a previous Elevated Pro Detailing customer to refer a friend. Your 10% discount applies to your next appointment. Your friend must be a new customer; their 10% discount applies to their first completed appointment. Have your friend mention your name when booking.</p>
           </div>
-          <img class="referral-art" src="assets/images/referral-friends.png?v=ad82a10" alt="Two friends fist bump beside their freshly detailed cars" width="1536" height="1024" loading="lazy" />
+          <img class="referral-art" src="assets/optimized/referral-friends.webp" width="1100" height="550" loading="lazy" decoding="async" alt="Two friends fist bump beside their freshly detailed cars" />
         </div>
       </div>
     </section>
@@ -1218,7 +1358,7 @@
 
           <div class="payments">
             <p>Accepted Payments</p>
-            <img src="assets/images/payments/payment methods.png" alt="Accepted Payments: Cash, Visa, Mastercard, American Express, Venmo" class="payment-logos" />
+            <img src="assets/optimized/payment-methods.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Accepted Payments: Cash, Visa, Mastercard, American Express, Venmo" class="payment-logos" />
           </div>
 
           <div class="hero-actions" style="justify-content:center;">

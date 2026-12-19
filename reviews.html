@@ -557,7 +557,8 @@
       .menu-toggle{padding:9px 8px;}
       .hero-media{min-width:0;}
     }
-    </style>
+      :where(img[width][height]) { height: auto; }
+  </style>
   </head>
   <body>
 
@@ -579,7 +580,7 @@
           href="index.html"
           aria-label="Elevated Pro Detailing Home"
           ><img
-            src="assets/images/branding/elevated-logo-slick-transparent-v2.png"
+            src="assets/optimized/elevated-logo-slick-transparent.webp" width="640" height="282"
             alt="Elevated Pro Detailing logo"
         /></a>
         <div class="mobile-actions">

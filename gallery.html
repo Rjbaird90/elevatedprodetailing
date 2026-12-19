@@ -642,7 +642,8 @@
           font-size: 10px;
         }
       }
-    </style>
+      :where(img[width][height]) { height: auto; }
+  </style>
   </head>
   <body>
 
@@ -664,7 +665,7 @@
           href="index.html"
           aria-label="Elevated Pro Detailing Home"
           ><img
-            src="assets/images/branding/elevated-logo-slick-transparent-v2.png"
+            src="assets/optimized/elevated-logo-slick-transparent.webp" width="640" height="282"
             alt="Elevated Pro Detailing logo"
         /></a>
         <div class="mobile-actions">
@@ -730,10 +731,8 @@
               aria-label="View headlight restoration before and after"
             >
               <img
-                src="assets/images/services/headlight-restoration-before-after.jpg?v=2"
+                src="assets/optimized/headlight-restoration-before-after.webp" width="876" height="960" loading="lazy" decoding="async"
                 alt="Cloudy, yellowed headlight before restoration on top and the clear lens after restoration below"
-                loading="lazy"
-                decoding="async"
                 style="object-fit: contain"
               />
               <span class="gallery-caption">Headlight Restoration</span>
@@ -745,10 +744,8 @@
               aria-label="View interior detail before and after"
             >
               <img
-                src="assets/images/gallery/mustang-mach-e-interior-before-after.png"
+                src="assets/optimized/mustang-mach-e-interior-before-after.webp" width="960" height="601" loading="lazy" decoding="async"
                 alt="Ford Mustang Mach-E interior before and after detailing, showing the cleaned dashboard, touchscreen, center console, seats, and floors"
-                loading="lazy"
-                decoding="async"
                 style="object-fit: contain"
               />
               <span class="gallery-caption">Interior Detail</span>
@@ -760,10 +757,8 @@
               aria-label="View ceramic coating before and after"
             >
               <img
-                src="assets/images/gallery/bmw-ceramic-coating-before-after.jpg"
+                src="assets/optimized/bmw-ceramic-coating-before-after.webp" width="873" height="960" loading="lazy" decoding="async"
                 alt="Ceramic coating job, before on top and after on bottom"
-                loading="lazy"
-                decoding="async"
                 style="object-fit: contain"
               />
               <span class="gallery-caption">Ceramic Coating</span>
@@ -773,9 +768,8 @@
               onclick="openLightbox('assets/images/gallery/ashley-interior-before-after.jpg')"
             >
               <img
-                src="assets/images/gallery/ashley-interior-before-after.jpg"
+                src="assets/optimized/ashley-interior-before-after.webp" width="898" height="960" loading="lazy" decoding="async"
                 alt="Jeep interior before and after professional detailing"
-                loading="lazy"
               />
             </button>
             <button
@@ -783,9 +777,8 @@
               onclick="openLightbox('assets/images/gallery/pat-exterior-before-after-enhanced.png')"
             >
               <img
-                src="assets/images/gallery/pat-exterior-before-after-enhanced.png"
+                src="assets/optimized/pat-exterior-before-after-enhanced.webp" width="960" height="595" loading="lazy" decoding="async"
                 alt="Red sedan exterior before and after professional detailing"
-                loading="lazy"
               />
             </button>
             <button
@@ -794,9 +787,8 @@
               aria-label="View 1-step paint correction before and after result"
             >
               <img
-                src="assets/images/services/1-step-paint-correction-before-after.jpg"
+                src="assets/optimized/1-step-paint-correction-before-after.webp" width="960" height="718" loading="lazy" decoding="async"
                 alt="Honda hood before and after a 1-step paint correction that removed bug etching"
-                loading="lazy"
               />
               <span class="gallery-caption">1-Step Paint Correction &bull; Bug Etching Removed</span>
             </button>
@@ -805,7 +797,7 @@
               onclick="openLightbox('assets/images/gallery/silverado-2500-interior-before-after.jpg')"
             >
               <img
-                src="assets/images/gallery/silverado-2500-interior-before-after.jpg"
+                src="assets/optimized/silverado-2500-interior-before-after.webp" width="960" height="891" loading="lazy" decoding="async"
                 alt="Chevrolet Silverado 2500 interior before and after detailing"
               />
             </button>
@@ -814,7 +806,7 @@
               onclick="openLightbox('assets/images/gallery/silverado-2500-exterior-before-after.jpg')"
             >
               <img
-                src="assets/images/gallery/silverado-2500-exterior-before-after.jpg"
+                src="assets/optimized/silverado-2500-exterior-before-after.webp" width="960" height="891" loading="lazy" decoding="async"
                 alt="Chevrolet Silverado 2500 exterior before and after detailing"
               />
             </button>
@@ -823,7 +815,7 @@
               onclick="openLightbox('assets/images/gallery/kim-f250-driver-before-after.jpg')"
             >
               <img
-                src="assets/images/gallery/kim-f250-driver-before-after.jpg"
+                src="assets/optimized/kim-f250-driver-before-after.webp" width="960" height="546" loading="lazy" decoding="async"
                 alt="Ford F-250 driver seat before and after detailing"
               />
             </button>
@@ -832,9 +824,8 @@
               onclick="openLightbox('assets/images/gallery/kim-dog-hair-before-after.jpg')"
             >
               <img
-                src="assets/images/gallery/kim-dog-hair-before-after.jpg"
+                src="assets/optimized/kim-dog-hair-before-after.webp" width="882" height="960" loading="lazy" decoding="async"
                 alt="Vehicle cargo area with heavy dog hair before and after professional detailing"
-                loading="lazy"
               />
             </button>
             <button
@@ -843,10 +834,8 @@
               aria-label="View pet hair removal before and after result"
             >
               <img
-                src="assets/images/gallery/deann-pet-hair-before-after.jpg"
+                src="assets/optimized/deann-pet-hair-before-after.webp" width="960" height="960" loading="lazy" decoding="async"
                 alt="Minivan interior with heavy pet hair before and after professional pet hair removal"
-                loading="lazy"
-                decoding="async"
               />
               <span class="gallery-caption">Pet Hair Removal</span>
             </button>
@@ -856,13 +845,13 @@
             >
               <div class="compare-before">
                 <img
-                  src="assets/images/gallery/durango-before.jpg"
+                  src="assets/optimized/durango-before.webp" width="1400" height="1050" loading="lazy" decoding="async"
                   alt="Durango interior before detailing"
                 />
               </div>
               <div class="compare-after">
                 <img
-                  src="assets/images/gallery/durango-after.jpg"
+                  src="assets/optimized/durango-after.webp" width="1400" height="1050" loading="lazy" decoding="async"
                   alt="Durango interior after detailing"
                 />
               </div>
@@ -885,13 +874,13 @@
             >
               <div class="compare-before">
                 <img
-                  src="assets/images/gallery/Backseat-Before.jpeg"
+                  src="assets/optimized/backseat-before.webp" width="1050" height="1400" loading="lazy" decoding="async"
                   alt="Back seat area before detailing"
                 />
               </div>
               <div class="compare-after">
                 <img
-                  src="assets/images/gallery/Backseat-after.jpeg"
+                  src="assets/optimized/backseat-after.webp" width="1050" height="1400" loading="lazy" decoding="async"
                   alt="Back seat area after detailing"
                 />
               </div>
@@ -913,7 +902,7 @@
               onclick="openLightbox('assets/images/gallery/Mike Before & After2.png')"
             >
               <img
-                src="assets/images/gallery/Mike Before & After2.png"
+                src="assets/optimized/mike-before-after2.webp" width="960" height="544" loading="lazy" decoding="async"
                 alt="Before and after detailing result"
               /></button
             ><button
@@ -921,7 +910,7 @@
               onclick="openLightbox('assets/images/gallery/Tasha Before & After1.png')"
             >
               <img
-                src="assets/images/gallery/Tasha Before & After1.png"
+                src="assets/optimized/tasha-before-after1.webp" width="960" height="540" loading="lazy" decoding="async"
                 alt="Before and after detailing result"
               /></button
             ><button
@@ -929,7 +918,7 @@
               onclick="openLightbox('assets/images/gallery/Before & After 4 pic2.png')"
             >
               <img
-                src="assets/images/gallery/Before & After 4 pic2.png"
+                src="assets/optimized/before-after-4-pic2.webp" width="960" height="891" loading="lazy" decoding="async"
                 alt="Before and after detailing result"
               /></button
             ><button
@@ -937,7 +926,7 @@
               onclick="openLightbox('assets/images/gallery/Between Seats B&A.jpg')"
             >
               <img
-                src="assets/images/gallery/Between Seats B&A.jpg"
+                src="assets/optimized/between-seats-b-a.webp" width="960" height="546" loading="lazy" decoding="async"
                 alt="Between seat detail transformation"
               /></button
             ><button
@@ -945,7 +934,7 @@
               onclick="openLightbox('assets/images/gallery/Before & After 4 pic Cheryl.jpg')"
             >
               <img
-                src="assets/images/gallery/Before & After 4 pic Cheryl.jpg"
+                src="assets/optimized/before-after-4-pic-cheryl.webp" width="960" height="891" loading="lazy" decoding="async"
                 alt="Before and after detailing result"
               /></button
             ><button
@@ -953,7 +942,7 @@
               onclick="openLightbox('assets/images/gallery/Before & After Work Van2.png')"
             >
               <img
-                src="assets/images/gallery/Before & After Work Van2.png"
+                src="assets/optimized/before-after-work-van2.webp" width="960" height="546" loading="lazy" decoding="async"
                 alt="Work van before and after detailing"
               />
             </button>
@@ -1040,4 +1029,3 @@
     </script>
   </body>
 </html>
-
