@@ -1190,7 +1190,7 @@
               (() => {
                 const video = document.querySelector('.hero-showcase-video');
                 const button = video.nextElementSibling;
-                const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+                let pausedByUser = false;
                 video.muted = true;
                 function showState() {
                   const label = video.paused ? 'Play' : 'Pause';
@@ -1201,20 +1201,22 @@
                 function start() {
                   video.play().catch(showState);
                 }
-                function applyPreference() {
-                  video.autoplay = !reduced.matches && !navigator.connection?.saveData;
-                  if (video.autoplay) start();
-                  else video.pause();
-                  showState();
+                function tryAutoplay() {
+                  if (!pausedByUser && !document.hidden && video.paused) start();
                 }
                 button.addEventListener('click', () => {
-                  if (video.paused) start();
-                  else video.pause();
+                  pausedByUser = !video.paused;
+                  video.autoplay = !pausedByUser;
+                  if (pausedByUser) video.pause();
+                  else start();
                 });
                 video.addEventListener('play', showState);
                 video.addEventListener('pause', showState);
-                reduced.addEventListener?.('change', applyPreference);
-                applyPreference();
+                video.addEventListener('canplay', tryAutoplay, { once: true });
+                window.addEventListener('pageshow', tryAutoplay);
+                document.addEventListener('visibilitychange', tryAutoplay);
+                showState();
+                tryAutoplay();
               })();
             </script>
             <div class="video-overlay">
