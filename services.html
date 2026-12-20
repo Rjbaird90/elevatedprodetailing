@@ -21,6 +21,9 @@
     .addon-result{grid-column:span 2;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:0;padding:0;overflow:hidden;border-color:rgba(201,162,39,.5);background:radial-gradient(circle at top right,rgba(201,162,39,.14),transparent 48%),rgba(255,255,255,.035)}.addon-result img{width:100%;height:220px;min-height:0;object-fit:contain;align-self:center;background:#050505}.addon-result-copy{padding:20px;display:flex;flex-direction:column;justify-content:center}.addon-result .result-label{color:var(--gold);font-size:11px;text-transform:uppercase;letter-spacing:.13em;margin-bottom:10px}.addon-result .result-title{font-family:"Playfair Display",Georgia,serif;color:var(--text);font-size:26px;line-height:1.05}.addon-result .result-price{font-size:26px}@media(max-width:980px){.addon-result{grid-column:span 1;grid-template-columns:1fr}.addon-result img{height:200px}.addon-result-copy{padding:18px}.addon-result .result-title{font-size:25px}}
     .protection-upgrade{margin:0 0 22px;padding:18px;border:1px solid rgba(201,162,39,.4);border-left:3px solid var(--gold);border-radius:14px;background:linear-gradient(135deg,rgba(201,162,39,.12),rgba(201,162,39,.025))}.protection-upgrade>strong{display:block;color:#f4d986;font-size:16px;line-height:1.4;margin-bottom:8px}.service-card .protection-upgrade p{font-size:14px;line-height:1.55;margin:0 0 12px}.protection-upgrade b{color:var(--text)}.protection-upgrade a{display:inline-block;color:#f4d986;font-size:14px;font-weight:800;line-height:1.5;text-decoration:underline;text-underline-offset:4px}.protection-upgrade a:hover{color:var(--text)}.protection-upgrade a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.protection-upgrade small{display:block;margin-top:10px;color:var(--muted);font-size:11px;line-height:1.5}
     :where(img[width][height]) { height: auto; }
+    .condition-note{margin-top:12px;padding:16px;border:1px solid var(--line);border-radius:14px;background:rgba(201,162,39,.065)}
+    .condition-note h4{margin:0 0 8px;color:#f4d986;font-size:16px;line-height:1.35}
+    .service-card .condition-note p{margin:0;font-size:14px;color:var(--text)}
   </style>
 <link rel="stylesheet" href="gift-certificates.css?v=20261102-1">
   <link rel="stylesheet" href="winter-notice.css">
@@ -150,6 +153,10 @@
               <div class="price-row"><span>Midsize SUV</span><strong>$145</strong></div>
               <div class="price-row"><span>Large SUV/Truck/Mini Van</span><strong>$165</strong></div>
             </div>
+            <aside class="condition-note">
+              <h4>Vehicle Condition &amp; Additional Charges</h4>
+              <p>Listed prices are based on vehicles with normal levels of dirt and buildup. Excessively dirty interiors, heavy staining, excessive sand, mud, or other conditions requiring significantly more time and labor may be subject to additional charges. All additional charges will be discussed and approved prior to beginning service.</p>
+            </aside>
           </article>
 
           <article class="service-card featured">
@@ -177,6 +184,10 @@
               <div class="price-row"><span>Midsize SUV</span><strong>$220</strong></div>
               <div class="price-row"><span>Large SUV/Truck/Mini Van</span><strong>$250</strong></div>
             </div>
+            <aside class="condition-note">
+              <h4>Vehicle Condition &amp; Additional Charges</h4>
+              <p>Listed prices are based on vehicles with normal levels of dirt and buildup. Excessively dirty interiors, heavy staining, excessive sand, mud, or other conditions requiring significantly more time and labor may be subject to additional charges. All additional charges will be discussed and approved prior to beginning service.</p>
+            </aside>
           </article>
 
           <article class="service-card" id="clay-bar-treatment">
