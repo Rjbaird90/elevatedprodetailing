@@ -264,6 +264,22 @@
       object-position:center;
       filter:saturate(1.06) contrast(1.04);
     }
+    .foam-toggle{
+      position:absolute;
+      top:16px;
+      right:16px;
+      z-index:3;
+      padding:10px 16px;
+      min-height:44px;
+      border:1px solid rgba(255,255,255,.5);
+      border-radius:24px;
+      background:rgba(0,0,0,.72);
+      color:white;
+      font:inherit;
+      font-size:14px;
+      font-weight:600;
+      cursor:pointer;
+    }
     .hero-video-card::after{
       content:"";
       position:absolute;
@@ -1165,31 +1181,40 @@
 
         <div class="hero-media">
           <div class="hero-video-card" aria-label="Foam cannon detailing process video">
-            <video muted loop playsinline preload="none" poster="assets/optimized/foam.webp" class="hero-showcase-video">
+            <video autoplay muted loop playsinline preload="metadata" poster="assets/optimized/foam.webp" class="hero-showcase-video">
               <source src="assets/optimized/foam.mp4" type="video/mp4">
               Your browser does not support video.
             </video>
+            <button class="foam-toggle" type="button" aria-label="Play foam cannon video" hidden>Play</button>
             <script>
               (() => {
                 const video = document.querySelector('.hero-showcase-video');
-                const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-                let visible = !('IntersectionObserver' in window);
-                function updatePlayback() {
-                  if (!visible || document.hidden || reduced.matches || navigator.connection?.saveData) {
-                    video.pause();
-                  } else {
-                    video.play().catch(() => {}); // Leave the poster if autoplay is blocked.
-                  }
+                const button = video.nextElementSibling;
+                const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+                video.muted = true;
+                function showState() {
+                  const label = video.paused ? 'Play' : 'Pause';
+                  button.textContent = label;
+                  button.setAttribute('aria-label', label + ' foam cannon video');
+                  button.hidden = false;
                 }
-                if (!visible) {
-                  new IntersectionObserver(([entry]) => {
-                    visible = entry.isIntersecting;
-                    updatePlayback();
-                  }).observe(video);
+                function start() {
+                  video.play().catch(showState);
                 }
-                document.addEventListener('visibilitychange', updatePlayback);
-                reduced.addEventListener?.('change', updatePlayback);
-                updatePlayback();
+                function applyPreference() {
+                  video.autoplay = !reduced.matches && !navigator.connection?.saveData;
+                  if (video.autoplay) start();
+                  else video.pause();
+                  showState();
+                }
+                button.addEventListener('click', () => {
+                  if (video.paused) start();
+                  else video.pause();
+                });
+                video.addEventListener('play', showState);
+                video.addEventListener('pause', showState);
+                reduced.addEventListener?.('change', applyPreference);
+                applyPreference();
               })();
             </script>
             <div class="video-overlay">
